@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نطق آخر الآية : رواية حفص عن عاصم</title>
+
+  <!-- تحميل Tailwind CSS لتنسيق الواجهة العصرية والمرونة عبر جميع الشاشات -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- تحميل خطوط عربية وإنجليزية احتياطية واضحة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    /**
+     * ضبط إعدادات Tailwind وإضافة المتغيرات اللونية المحددة في لوحة التصميم
+     */
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royalBlue: "#4E73DF",
+            sandyGold: "#C2A36B",
+            warmSand: "#D8BA8A",
+            softCream: "#F3F5C6",
+            oliveDark: "#437313",
+            ivoryBg: "#FAF6EE",
+            pureWhite: "#FFFFFF",
+          },
+          fontFamily: {
+            ammari: [
+              '"Al-Ammari"',
+              '"Ammari"',
+              '"Amiri"',
+              '"Almarai"',
+              '"Noto Kufi Arabic"',
+              "serif",
+            ],
+            sans: [
+              '"Al-Ammari"',
+              '"Ammari"',
+              '"Almarai"',
+              '"Inter"',
+              '"Noto Kufi Arabic"',
+              '"Amiri"',
+              "sans-serif",
+            ],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+
+    /* تعريف خط العماري أولًا مع توفير خطوط احتياطية مضمونة الوضوح */
+    @font-face {
+      font-family: "Al-Ammari";
+      src: local("Al-Ammari"), local("Ammari"), local("Al Ammari");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Nastaliq MT";
+      src: local("Nastaliq MT"), local("Urdu Typesetting");
+      font-display: swap;
+    }
+
+    :root {
+      --color-royal-blue: #4E73DF;
+      --color-sandy-gold: #C2A36B;
+      --color-warm-sand: #D8BA8A;
+      --color-soft-cream: #F3F5C6;
+      --color-olive-dark: #437313;
+      --color-ivory-bg: #FAF6EE;
+      --color-pure-white: #FFFFFF;
+      --font-main: "Al-Ammari", "Ammari", "Almarai", "Inter", "Amiri", "Noto Kufi Arabic", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-main);
+      background-color: var(--color-ivory-bg);
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    html[dir="rtl"] body {
+      direction: rtl;
+      text-align: right;
+    }
+
+    html[dir="ltr"] body {
+      direction: ltr;
+      text-align: left;
+    }
+
+    :root {
+      --color-royal-blue: #4E73DF;
+      --color-sandy-gold: #C2A36B;
+      --color-warm-sand: #D8BA8A;
+      --color-soft-cream: #F3F5C6;
+      --color-olive-dark: #437313;
+      --color-ivory-bg: #FAF6EE;
+      --color-pure-white: #FFFFFF;
+      --font-main: "Al-Ammari", "Ammari", "Almarai", "Amiri", "Noto Kufi Arabic", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-main);
+      background-color: var(--color-ivory-bg);
+      color: #1e293b;
+      direction: rtl;
+      text-align: right;
+      overflow-x: hidden;
+    }
+
+    /* زخرفة هندسية إسلامية خفيفة ومتقنة في الخلفية */
+    .islamic-pattern {
+      background-color: var(--color-ivory-bg);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(78, 115, 223, 0.06) 0%, transparent 38%),
+        radial-gradient(circle at 88% 82%, rgba(67, 115, 19, 0.07) 0%, transparent 40%),
+        linear-gradient(135deg, rgba(194, 163, 107, 0.08) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(216, 186, 138, 0.08) 25%, transparent 25%);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    /* بطاقة الشريحة بأبعاد عرض تقديمي متجاوبة */
+    .slide-stage {
+      background: var(--color-pure-white);
+      border: 2px solid var(--color-warm-sand);
+      box-shadow:
+        0 20px 45px -15px rgba(67, 115, 19, 0.14),
+        0 6px 18px -6px rgba(78, 115, 223, 0.08);
+      transition: transform 0.28s ease, opacity 0.28s ease;
+    }
+
+    .slide-enter {
+      animation: slideFadeIn 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.992);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* تنسيق الآيات القرآنية بوضوح عالٍ */
+    .quran-ayah {
+      font-family: "Amiri", "Al-Ammari", "Ammari", serif;
+      color: var(--color-olive-dark);
+      font-weight: 700;
+      line-height: 1.9;
+    }
+
+    /* تنسيق خط نستعليق لشريحة الغلاف مع ارتفاع سطر واسع لمنع قص التشكيل */
+    .nastaliq-cover-title {
+      font-family: "Nastaliq MT", "Noto Nastaliq Urdu", "Urdu Typesetting", serif;
+      line-height: 2.4;
+      padding-top: 0.35em;
+      padding-bottom: 0.35em;
+    }
+
+    /* بطاقة المثال القرآني */
+    .example-card {
+      background-color: var(--color-ivory-bg);
+      border: 1px solid var(--color-warm-sand);
+      transition: all 0.2s ease;
+    }
+
+    html[dir="rtl"] .example-card {
+      border-right: 4px solid var(--color-sandy-gold);
+    }
+
+    html[dir="ltr"] .example-card {
+      border-left: 4px solid var(--color-sandy-gold);
+    }
+
+    html[dir="rtl"] .example-card:hover {
+      border-right-color: var(--color-royal-blue);
+      box-shadow: 0 8px 18px -8px rgba(78, 115, 223, 0.18);
+    }
+
+    html[dir="ltr"] .example-card:hover {
+      border-left-color: var(--color-royal-blue);
+      box-shadow: 0 8px 18px -8px rgba(78, 115, 223, 0.18);
+    }
+
+    /* صندوق الملاحظات والتنبيهات باللون الأصفر الكريمي الباهت */
+    .cream-callout {
+      background-color: var(--color-soft-cream);
+      border: 1px solid var(--color-sandy-gold);
+      color: #263218;
+    }
+
+    /* شريط تمرير أنيق للشبكة والمحتوى */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--color-ivory-bg);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--color-warm-sand);
+      border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--color-sandy-gold);
+    }
+
+    /* وضع ملء الشاشة المخصص */
+    .presentation-fullscreen {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: var(--color-ivory-bg);
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body class="islamic-pattern min-h-screen flex flex-col">
+
+  <!-- الشريط العلوي التفاعلي -->
+  <header class="w-full bg-pureWhite/95 backdrop-blur border-b-2 border-warmSand sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+
+      <!-- هوية العرض -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div id="brandLogoLetter" class="w-10 h-10 rounded-xl bg-oliveDark text-pureWhite flex items-center justify-center font-bold text-lg shadow shrink-0">
+          ح
+        </div>
+        <div class="min-w-0">
+          <h1 id="headerTitle" class="text-sm sm:text-base md:text-lg font-extrabold text-oliveDark truncate">
+            نطق آخر الآية
+          </h1>
+          <p id="headerSubtitle" class="text-xs text-slate-600 truncate">
+            رواية حفص عن عاصم
+          </p>
+        </div>
+      </div>
+
+      <!-- أدوات التحكم العلوية: تبديل اللغة وملء الشاشة -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <button
+          id="langToggleBtn"
+          type="button"
+          onclick="toggleLanguage()"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-ivoryBg hover:bg-softCream text-oliveDark border border-sandyGold transition flex items-center gap-1.5 cursor-pointer"
+          aria-label="تبديل اللغة بين العربية والإنجليزية"
+        >
+          <svg class="w-4 h-4 text-royalBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+          </svg>
+          <span id="langToggleLabel">English</span>
+        </button>
+
+        <button
+          id="fullscreenBtn"
+          type="button"
+          onclick="toggleFullscreenMode()"
+          class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-royalBlue hover:opacity-95 text-pureWhite shadow-sm transition flex items-center gap-1.5 cursor-pointer"
+          aria-label="وضع ملء الشاشة"
+        >
+          <svg id="fullscreenIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+          </svg>
+          <span id="fullscreenLabel">ملء الشاشة</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط التقدم العلوي للعرض التقديمي -->
+    <div class="w-full h-1.5 bg-ivoryBg">
+      <div
+        id="progressBar"
+        class="h-full bg-gradient-to-l from-royalBlue via-sandyGold to-oliveDark transition-all duration-300"
+        style="width: 20%;"
+      ></div>
+    </div>
+  </header>
+
+  <!-- منطقة المحتوى الرئيسية -->
+  <main id="deckContainer" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-7 flex flex-col justify-between gap-5">
+
+    <!-- رسالة تنبيه داخلية (بديلة عن alert) عند الحاجة -->
+    <div id="statusBanner" class="hidden bg-softCream border border-sandyGold text-slate-900 rounded-2xl px-4 py-3 text-sm font-bold flex items-center justify-between gap-3">
+      <span id="statusBannerText"></span>
+      <button id="statusBannerClose" type="button" onclick="hideBanner()" class="text-xs px-2.5 py-1 rounded-lg bg-pureWhite border border-sandyGold text-oliveDark cursor-pointer">
+        إغلاق
+      </button>
+    </div>
+
+    <!-- منصة عرض الشريحة النشطة -->
+    <section id="slideStageSection" class="w-full flex-1 flex flex-col items-center justify-center">
+      <article
+        id="slideCanvas"
+        class="slide-stage slide-enter w-full rounded-3xl p-5 sm:p-8 md:p-10 relative overflow-hidden"
+        aria-live="polite"
+      >
+        <!-- يتم حقن محتوى الشريحة ديناميكيًا بواسطة JavaScript -->
+      </article>
+    </section>
+
+    <!-- شريط التنقل السفلي وأزرار الشرائح -->
+    <nav id="bottomNav" aria-label="التنقل بين الشرائح" class="w-full bg-pureWhite/95 border-2 border-warmSand rounded-2xl p-3 sm:p-4 shadow-sm">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-3">
+
+        <!-- زر السابق -->
+        <button
+          id="prevSlideBtn"
+          type="button"
+          onclick="changeSlide(-1)"
+          class="w-full md:w-auto px-5 py-2.5 rounded-xl font-bold text-sm bg-ivoryBg hover:bg-softCream text-oliveDark border-2 border-sandyGold disabled:opacity-40 disabled:cursor-not-allowed transition flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <svg id="prevArrowIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+          <span id="prevSlideLabel">الشريحة السابقة</span>
+        </button>
+
+        <!-- أزرار أرقام الشرائح وعناوينها المختصرة -->
+        <div id="slidePillsContainer" class="flex items-center justify-center gap-2 flex-wrap"></div>
+
+        <!-- زر التالي -->
+        <button
+          id="nextSlideBtn"
+          type="button"
+          onclick="changeSlide(1)"
+          class="w-full md:w-auto px-5 py-2.5 rounded-xl font-bold text-sm bg-oliveDark hover:opacity-95 text-pureWhite shadow-sm disabled:opacity-40 disabled:cursor-not-allowed transition flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <span id="nextSlideLabel">الشريحة التالية</span>
+          <svg id="nextArrowIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+
+      </div>
+
+      <!-- نقاط مؤشر الشرائح -->
+      <div class="mt-3 pt-2.5 border-t border-warmSand/60 flex items-center justify-center">
+        <div id="slideDotsContainer" class="flex items-center gap-2" aria-label="نقاط مؤشر الشرائح"></div>
+      </div>
+    </nav>
+
+  </main>
+
+  <script>
+    /**
+     * نصوص الواجهة الثابتة باللغتين العربية والإنجليزية
+     */
+    const uiTranslations = {
+      ar: {
+        pageTitle: "نطق آخر الآية : رواية حفص عن عاصم",
+        logoLetter: "ح",
+        headerTitle: "نطق آخر الآية",
+        headerSubtitle: "رواية حفص عن عاصم",
+        langButton: "English",
+        langAria: "التبديل إلى اللغة الإنجليزية",
+        fullscreenEnter: "ملء الشاشة",
+        fullscreenExit: "خروج من ملء الشاشة",
+        prevSlide: "الشريحة السابقة",
+        nextSlide: "الشريحة التالية",
+        sourcePrefix: "المصدر:",
+        closeBtn: "إغلاق",
+        errorMsg: "حدث خطأ أثناء عرض الشريحة، يرجى المحاولة مرة أخرى.",
+        slideAriaPrefix: "الانتقال إلى الشريحة",
+      },
+      en: {
+        pageTitle: "Pronouncing the End of the Ayah : Hafs 'an 'Asim",
+        logoLetter: "H",
+        headerTitle: "Pronouncing the End of the Ayah",
+        headerSubtitle: "Hafs 'an 'Asim Narration",
+        langButton: "العربية",
+        langAria: "Switch to Arabic",
+        fullscreenEnter: "Fullscreen",
+        fullscreenExit: "Exit Fullscreen",
+        prevSlide: "Previous Slide",
+        nextSlide: "Next Slide",
+        sourcePrefix: "Source:",
+        closeBtn: "Close",
+        errorMsg: "An error occurred while displaying the slide. Please try again.",
+        slideAriaPrefix: "Go to slide",
+      },
+    };
+
+    /**
+     * بيانات الشرائح الخمس باللغتين العربية والإنجليزية
+     * مع الإبقاء على نص الآيات القرآنية بالرسم العثماني الأصيل
+     */
+    const slidesData = [
+      {
+        id: 1,
+        type: "cover",
+        ar: {
+          shortTitle: "الغلاف",
+          coverTitle: "القاعدة العامة للوقف على آخر حرف الاية",
+          subtitle: "رواية حفص عن عاصم",
+        },
+        en: {
+          shortTitle: "Cover",
+          coverTitle: "القاعدة العامة للوقف على آخر حرف الاية",
+          englishHeading: "General Rule for Pausing on the Last Letter of the Verse",
+          subtitle: "Hafs 'an 'Asim Narration",
+        },
+      },
+      {
+        id: 2,
+        type: "lesson",
+        ar: {
+          shortTitle: "آخر حرف في الآية",
+          title: "نطق آخر الآية",
+          subtitle: "القاعدة العامة للوقف على آخر حرف في الآية",
+          explanation:
+            "تدور الفكرة كاملة حول آخر حرف في الآية عند الوقف عليه في رواية حفص عن عاصم، حيث يُحذف التنوين أو الحركة الظاهرة ويُراعى آخر حرف في الآية بالسكون المحض كأصل، أو بالروم، أو بالإشمام، أو بمد العوض في تنوين الفتح لغير التاء المربوطة، بينما تُبدل التاء المربوطة المنونة بالفتح هاءً ساكنة.",
+          examples: [
+            {
+              num: "١",
+              verse: "﴿وَاللَّهُ وَاسِعٌ عَلِيمٌ﴾",
+              rule: "آخر حرف في الآية هو الميم المنونة بالضم، ويُوقف عليه بالسكون المحض أو الروم أو الإشمام بعد حذف التنوين.",
+              source: "القرآن الكريم، سورة البقرة، الآية ٢٤٧",
+            },
+            {
+              num: "٢",
+              verse: "﴿وَكَفَىٰ بِاللَّهِ وَكِيلًا﴾",
+              rule: "آخر حرف في الآية منوّن بالفتح، فيُحذف التنوين ويُعَوَّض عنه بألف مدّ مقدارها حركتان عند الوقف.",
+              source: "القرآن الكريم، سورة الأحزاب، الآية ٣",
+            },
+            {
+              num: "٣",
+              verse: "﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ﴾",
+              rule: "آخر حرف في الكلمة المنونة بالفتح هو التاء المربوطة، وتُبدل عند الوقف هاءً ساكنة ولا يكون فيها مد عوض.",
+              source: "القرآن الكريم، سورة الأنبياء، الآية ١٠٧",
+            },
+            {
+              num: "٤",
+              verse: "﴿فِي لَوْحٍ مَّحْفُوظٍ﴾",
+              rule: "آخر حرف في الآية هو الظاء المنونة بالكسر، ويُوقف عليها بالسكون المحض أو الروم فقط ويمتنع الإشمام.",
+              source: "القرآن الكريم، سورة البروج، الآية ٢٢",
+            },
+          ],
+        },
+        en: {
+          shortTitle: "Final Letter Rule",
+          title: "Pronouncing the End of the Ayah",
+          subtitle: "General Rule for Pausing on the Last Letter of the Verse",
+          explanation:
+            "The core rule centers on the final letter of the Ayah when stopping in the narration of Hafs 'an 'Asim: Tanween or the apparent vowel is dropped, and the final letter is pronounced with pure Sukoon as the default, or with Rawm, or with Ishmam, or with Madd al-'Iwad (two counts of Alif) for Tanween al-Fath except on Taa Marbutah, which changes into a silent Haa.",
+          examples: [
+            {
+              num: "1",
+              verse: "﴿وَاللَّهُ وَاسِعٌ عَلِيمٌ﴾",
+              rule: "The final letter in (عَلِيمٌ) is Meem with Tanween al-Damm; after dropping Tanween, one stops with pure Sukoon, Rawm, or Ishmam.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 247",
+            },
+            {
+              num: "2",
+              verse: "﴿وَكَفَىٰ بِاللَّهِ وَكِيلًا﴾",
+              rule: "The final word (وَكِيلًا) ends with Tanween al-Fath; Tanween is dropped and compensated with a lengthened Alif of two counts upon stopping.",
+              source: "The Holy Quran, Surah Al-Ahzab, Ayah 3",
+            },
+            {
+              num: "3",
+              verse: "﴿وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ﴾",
+              rule: "The word (رَحْمَةً) ends with Taa Marbutah carrying Tanween al-Fath; upon stopping, it is pronounced as a silent Haa without Madd al-'Iwad.",
+              source: "The Holy Quran, Surah Al-Anbiya, Ayah 107",
+            },
+            {
+              num: "4",
+              verse: "﴿فِي لَوْحٍ مَّحْفُوظٍ﴾",
+              rule: "The final letter in (مَّحْفُوظٍ) is Dhaa with Tanween al-Kasr; one stops on it with pure Sukoon or Rawm only, while Ishmam is not permitted.",
+              source: "The Holy Quran, Surah Al-Buruj, Ayah 22",
+            },
+          ],
+        },
+      },
+      {
+        id: 3,
+        type: "lesson",
+        ar: {
+          shortTitle: "التنوين في آخر الآية",
+          title: "نطق آخر الآية",
+          subtitle: "التنوين في آخر الآية",
+          explanation:
+            "يتركّز الحكم في آخر حرف في الآية إذا كان منوّنًا؛ ففي تنوين الفتح يُعوَّض بألف تمد حركتين (مد العوض) في غير التاء المربوطة التي تُبدل عند الوقف هاءً ساكنة، وفي تنوين الضم يُحذف التنوين ويُوقف بالسكون المحض أو الروم أو الإشمام، وفي تنوين الكسر يُحذف التنوين ويُوقف بالسكون المحض أو الروم فقط.",
+          examples: [
+            {
+              num: "١",
+              verse: "﴿وَلَتَعْلُنَّ عُلُوًّا كَبِيرًا﴾",
+              rule: "آخر حرف في الآية منوّن بالفتح، فيُحذف التنوين ويُوقف عليه بألف مدّ مقدارها حركتان (مد العوض).",
+              source: "القرآن الكريم، سورة الإسراء، الآية ٤",
+            },
+            {
+              num: "٢",
+              verse: "﴿وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا﴾",
+              rule: "آخر حرف في الآية منوّن بالفتح، فيُوقف عليه بمد العوض حركتين عند الوقف ويزول في الوصل.",
+              source: "القرآن الكريم، سورة النساء، الآية ١٧",
+            },
+            {
+              num: "٣",
+              verse: "﴿إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾",
+              rule: "آخر حرف في الآية هو الميم المنونة بالضم، فيُحذف التنوين ويُوقف بالسكون المحض أو الروم أو الإشمام.",
+              source: "القرآن الكريم، سورة البقرة، الآية ١٧٣",
+            },
+            {
+              num: "٤",
+              verse: "﴿مِن لَّدُنْ حَكِيمٍ خَبِيرٍ﴾",
+              rule: "آخر حرف في الآية هو الراء المنونة بالكسر، فيُحذف التنوين ويُوقف بالسكون المحض أو الروم فقط.",
+              source: "القرآن الكريم، سورة هود، الآية ١",
+            },
+          ],
+        },
+        en: {
+          shortTitle: "Tanween at End of Ayah",
+          title: "Pronouncing the End of the Ayah",
+          subtitle: "Tanween at the End of the Ayah",
+          explanation:
+            "The ruling focuses on the final letter of the Ayah when it carries Tanween: Tanween al-Fath is replaced by a two-count Alif (Madd al-'Iwad) except on Taa Marbutah which becomes a silent Haa; Tanween al-Damm is dropped and stopped on with pure Sukoon, Rawm, or Ishmam; Tanween al-Kasr is dropped and stopped on with pure Sukoon or Rawm only.",
+          examples: [
+            {
+              num: "1",
+              verse: "﴿وَلَتَعْلُنَّ عُلُوًّا كَبِيرًا﴾",
+              rule: "The final word (كَبِيرًا) carries Tanween al-Fath; Tanween is removed and replaced with a two-count Alif (Madd al-'Iwad) upon stopping.",
+              source: "The Holy Quran, Surah Al-Isra, Ayah 4",
+            },
+            {
+              num: "2",
+              verse: "﴿وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا﴾",
+              rule: "The final word (حَكِيمًا) carries Tanween al-Fath; it is pronounced with Madd al-'Iwad for two counts when stopping, and disappears when continuing.",
+              source: "The Holy Quran, Surah An-Nisa, Ayah 17",
+            },
+            {
+              num: "3",
+              verse: "﴿إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ﴾",
+              rule: "The final letter in (رَحِيمٌ) is Meem with Tanween al-Damm; Tanween is dropped and one stops with pure Sukoon, Rawm, or Ishmam.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 173",
+            },
+            {
+              num: "4",
+              verse: "﴿مِن لَّدُنْ حَكِيمٍ خَبِيرٍ﴾",
+              rule: "The final letter in (خَبِيرٍ) is Raa with Tanween al-Kasr; Tanween is dropped and one stops with pure Sukoon or Rawm only.",
+              source: "The Holy Quran, Surah Hud, Ayah 1",
+            },
+          ],
+        },
+      },
+      {
+        id: 4,
+        type: "lesson",
+        ar: {
+          shortTitle: "الروم والإشمام وأصلهما",
+          title: "نطق آخر الآية",
+          subtitle: "تعريف وشرح الروم والإشمام",
+          explanation:
+            "يتعلق الروم والإشمام ببيان حركة آخر حرف في الآية عند الوقف؛ فالروم هو النطق ببعض الحركة بصوت خفي يسمعه القريب دون البعيد (في الضم والكسر فقط)، والإشمام هو ضمّ الشفتين بعد تسكين الحرف المضموم إشارةً إلى الضمة بلا صوت يراه المبصر دون الأعمى (في الضم فقط)، وقد جاءا من التلقي المتواتر عن النبي صلى الله عليه وسلم وسليقة العرب لبيان حركة آخر حرف في الآية عند الوقف.",
+          examples: [
+            {
+              num: "١",
+              verse: "﴿وَاللَّهُ عَزِيزٌ حَكِيمٌ﴾",
+              rule: "آخر حرف في الآية مضموم، فيصح الوقف عليه بالروم أو الإشمام لبيان الضمة منقولًا بالرواية المتواترة.",
+              source: "القرآن الكريم، سورة البقرة، الآية ٢٢٠",
+            },
+            {
+              num: "٢",
+              verse: "﴿وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ﴾",
+              rule: "آخر حرف في الآية مضموم، فيصح الوقف عليه بالروم (صوت خفي) أو الإشمام (ضم الشفتين بلا صوت).",
+              source: "القرآن الكريم، سورة البقرة، الآية ٢٨٢",
+            },
+            {
+              num: "٣",
+              verse: "﴿فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلِيمٌ﴾".replace("عَلِيمٌ", "عَلَيْهِ"),
+              rule: "آخر حرف في الكلمة المنونة بالكسر (عَادٍ) يصح عند الوقف عليه الروم فقط ويمتنع الإشمام.",
+              source: "القرآن الكريم، سورة البقرة، الآية ١٧٣",
+            },
+            {
+              num: "٤",
+              verse: "﴿وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ﴾",
+              rule: "آخر حرف في الآية مضموم، فيصح بيان حركته عند الوقف بالروم أو الإشمام وفق سليقة العرب والتلقي.",
+              source: "القرآن الكريم، سورة البقرة، الآية ٢٣٤",
+            },
+          ],
+        },
+        en: {
+          shortTitle: "Rawm & Ishmam",
+          title: "Pronouncing the End of the Ayah",
+          subtitle: "Definition and Explanation of Rawm and Ishmam",
+          explanation:
+            "Rawm and Ishmam clarify the vowel of the final letter of the Ayah upon stopping: Rawm is pronouncing part of the vowel in a soft voice heard by someone nearby (for Dammah and Kasrah only), while Ishmam is rounding the lips immediately after making the final Dammah letter silent without any sound, seen by the sighted (for Dammah only). Both are established through continuous oral transmission from the Prophet (peace be upon him) and classical Arabic speech.",
+          examples: [
+            {
+              num: "1",
+              verse: "﴿وَاللَّهُ عَزِيزٌ حَكِيمٌ﴾",
+              rule: "The final letter in (حَكِيمٌ) carries Dammah; stopping with Rawm or Ishmam is valid to indicate the Dammah through authentic transmission.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 220",
+            },
+            {
+              num: "2",
+              verse: "﴿وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ﴾",
+              rule: "The final letter in (عَلِيمٌ) carries Dammah; stopping with Rawm (soft voice) or Ishmam (silent lip rounding) is permitted.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 282",
+            },
+            {
+              num: "3",
+              verse: "﴿فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ﴾",
+              rule: "The final letter in (عَادٍ) carries Tanween al-Kasr; stopping with Rawm only is valid, while Ishmam is not permitted.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 173",
+            },
+            {
+              num: "4",
+              verse: "﴿وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ﴾",
+              rule: "The final letter in (خَبِيرٌ) carries Dammah; its vowel may be indicated upon stopping using Rawm or Ishmam.",
+              source: "The Holy Quran, Surah Al-Baqarah, Ayah 234",
+            },
+          ],
+        },
+      },
+      {
+        id: 5,
+        type: "closing",
+        ar: {
+          shortTitle: "الخاتمة والتواصل",
+        },
+        en: {
+          shortTitle: "Credits & Contact",
+        },
+      },
+    ];
+
+    // حالة التطبيق الحالية (تحافظ على الشريحة الحالية عند تغيير اللغة)
+    let currentSlideIndex = 0;
+    let currentLang = "ar";
+
+    /**
+     * تبديل اللغة الفوري بين العربية والإنجليزية على نفس الشريحة الحالية
+     */
+    function toggleLanguage() {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      applyLanguageLayout();
+      renderCurrentSlide();
+    }
+
+    /**
+     * تحديث اتجاه الصفحة والنصوص الثابتة وأيقونات الأسهم حسب اللغة المختارة
+     */
+    function applyLanguageLayout() {
+      const htmlEl = document.documentElement;
+      const t = uiTranslations[currentLang];
+      const isArabic = currentLang === "ar";
+
+      htmlEl.setAttribute("lang", currentLang);
+      htmlEl.setAttribute("dir", isArabic ? "rtl" : "ltr");
+      document.title = t.pageTitle;
+
+      const logoEl = document.getElementById("brandLogoLetter");
+      const titleEl = document.getElementById("headerTitle");
+      const subEl = document.getElementById("headerSubtitle");
+      const langBtn = document.getElementById("langToggleBtn");
+      const langLabel = document.getElementById("langToggleLabel");
+      const prevLabel = document.getElementById("prevSlideLabel");
+      const nextLabel = document.getElementById("nextSlideLabel");
+      const closeBtn = document.getElementById("statusBannerClose");
+      const progressBar = document.getElementById("progressBar");
+      const prevArrow = document.getElementById("prevArrowIcon");
+      const nextArrow = document.getElementById("nextArrowIcon");
+
+      if (logoEl) logoEl.textContent = t.logoLetter;
+      if (titleEl) titleEl.textContent = t.headerTitle;
+      if (subEl) subEl.textContent = t.headerSubtitle;
+      if (langLabel) langLabel.textContent = t.langButton;
+      if (langBtn) langBtn.setAttribute("aria-label", t.langAria);
+      if (prevLabel) prevLabel.textContent = t.prevSlide;
+      if (nextLabel) nextLabel.textContent = t.nextSlide;
+      if (closeBtn) closeBtn.textContent = t.closeBtn;
+
+      if (progressBar) {
+        progressBar.classList.remove("bg-gradient-to-l", "bg-gradient-to-r");
+        progressBar.classList.add(isArabic ? "bg-gradient-to-l" : "bg-gradient-to-r");
+      }
+
+      // عكس اتجاه أسهم السابق والتالي بما يناسب RTL و LTR
+      if (prevArrow) {
+        prevArrow.innerHTML = isArabic
+          ? '<path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />'
+          : '<path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />';
+      }
+      if (nextArrow) {
+        nextArrow.innerHTML = isArabic
+          ? '<path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />'
+          : '<path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />';
+      }
+
+      updateFullscreenLabel();
+    }
+
+    /**
+     * تحديث نص زر ملء الشاشة حسب الحالة الحالية واللغة
+     */
+    function updateFullscreenLabel() {
+      const label = document.getElementById("fullscreenLabel");
+      const container = document.getElementById("deckContainer");
+      const t = uiTranslations[currentLang];
+      if (!label || !container) return;
+
+      const isFull =
+        Boolean(document.fullscreenElement) ||
+        container.classList.contains("presentation-fullscreen");
+      label.textContent = isFull ? t.fullscreenExit : t.fullscreenEnter;
+    }
+
+    /**
+     * عرض رسالة تنبيه داخلية واضحة دون استخدام alert
+     */
+    function showBanner(message) {
+      const banner = document.getElementById("statusBanner");
+      const textEl = document.getElementById("statusBannerText");
+      if (!banner || !textEl) return;
+      textEl.textContent = message;
+      banner.classList.remove("hidden");
+    }
+
+    function hideBanner() {
+      const banner = document.getElementById("statusBanner");
+      if (banner) banner.classList.add("hidden");
+    }
+
+    /**
+     * بناء محتوى الشريحة (غلاف، درس، أو ختام وتواصل) مع الحفاظ على الرسم العثماني للآيات
+     */
+    function renderSlideContent(slide) {
+      const content = slide[currentLang];
+      const t = uiTranslations[currentLang];
+
+      // ١. شريحة الغلاف الافتتاحية بخط نستعليق
+      if (slide.type === "cover") {
+        const englishSubBlock =
+          currentLang === "en"
+            ? `<p dir="ltr" class="text-lg sm:text-xl md:text-2xl font-bold text-royalBlue mt-2">
+                 ${content.englishHeading}
+               </p>`
+            : "";
+
+        return `
+          <div class="min-h-[380px] sm:min-h-[440px] flex flex-col items-center justify-center text-center px-3 sm:px-8 py-8 relative">
+            <div class="w-24 h-1.5 rounded-full bg-sandyGold mb-6"></div>
+            <h2 dir="rtl" class="nastaliq-cover-title text-3xl sm:text-4xl md:text-5xl font-bold text-oliveDark max-w-4xl mx-auto">
+              ${content.coverTitle}
+            </h2>
+            ${englishSubBlock}
+            <div class="mt-8 inline-flex items-center px-5 py-2 rounded-full bg-ivoryBg border border-warmSand text-sm sm:text-base font-bold text-oliveDark">
+              ${content.subtitle}
+            </div>
+            <div class="w-24 h-1.5 rounded-full bg-royalBlue mt-8"></div>
+          </div>
+        `;
+      }
+
+      // ٢. شريحة الختام والتواصل ورمز QR لمنصة بريبلي
+      if (slide.type === "closing") {
+        const preplyUrl = "https://preply.com/en/?pref=MjM3MDcyMjE=&id=1778513170.943375&ep=w1";
+        const emailAddress = "Budoorashamikh@gmail.com";
+
+        return `
+          <div class="space-y-6 py-2">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+
+              <!-- عمود النصوص الثنائية (العربية والإنجليزية) -->
+              <div class="lg:col-span-8 space-y-5">
+
+                <!-- القسم العربي -->
+                <div dir="rtl" class="bg-ivoryBg rounded-2xl p-5 sm:p-6 border border-warmSand border-r-4 border-r-oliveDark space-y-3 text-right">
+                  <p class="text-base sm:text-lg md:text-xl font-extrabold text-oliveDark">
+                    تم إعداد هذا العمل والتحقق منه من قِبل بدور محمد
+                  </p>
+                  <div class="space-y-1">
+                    <p class="text-sm sm:text-base text-slate-800 font-semibold">
+                      للتعديل أو الاستفسار، يسعدني تواصلكم عبر البريد الإلكتروني
+                    </p>
+                    <a
+                      href="mailto:${emailAddress}"
+                      dir="ltr"
+                      class="inline-block text-sm sm:text-base font-bold text-royalBlue hover:underline break-all"
+                    >
+                      ${emailAddress}
+                    </a>
+                  </div>
+                  <div class="space-y-1 pt-1 border-t border-warmSand/70">
+                    <p class="text-sm sm:text-base text-slate-800 font-semibold">
+                      للتسجيل في الدروس، يمكنكم زيارة صفحتي على منصة بريبلي
+                    </p>
+                    <a
+                      href="${preplyUrl}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      dir="ltr"
+                      class="inline-block text-xs sm:text-sm font-bold text-royalBlue hover:underline break-all"
+                    >
+                      ${preplyUrl}
+                    </a>
+                  </div>
+                </div>
+
+                <!-- القسم الإنجليزي -->
+                <div dir="ltr" class="bg-ivoryBg rounded-2xl p-5 sm:p-6 border border-warmSand border-l-4 border-l-royalBlue space-y-3 text-left">
+                  <p class="text-base sm:text-lg md:text-xl font-extrabold text-oliveDark">
+                    Compiled and verified by Budoor Mohammed
+                  </p>
+                  <div class="space-y-1">
+                    <p class="text-sm sm:text-base text-slate-800 font-semibold">
+                      For edits or inquiries, please contact me via email:
+                    </p>
+                    <a
+                      href="mailto:${emailAddress}"
+                      class="inline-block text-sm sm:text-base font-bold text-royalBlue hover:underline break-all"
+                    >
+                      ${emailAddress}
+                    </a>
+                  </div>
+                  <div class="space-y-1 pt-1 border-t border-warmSand/70">
+                    <p class="text-sm sm:text-base text-slate-800 font-semibold">
+                      To book your lessons, visit my profile on Preply:
+                    </p>
+                    <a
+                      href="${preplyUrl}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-block text-xs sm:text-sm font-bold text-royalBlue hover:underline break-all"
+                    >
+                      ${preplyUrl}
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- عمود رمز الاستجابة السريعة (QR) لمنصة بريبلي -->
+              <div class="lg:col-span-4 flex flex-col items-center justify-center">
+                <a
+                  href="${preplyUrl}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bg-pureWhite p-4 sm:p-5 rounded-3xl border-2 border-sandyGold shadow-md hover:border-royalBlue transition flex flex-col items-center gap-3 max-w-xs w-full"
+                >
+                  <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden bg-pureWhite flex items-center justify-center border border-warmSand/60">
+                    <img
+                      src="preply QR.png"
+                      alt="Preply QR Code - Budoor Mohammed"
+                      class="w-full h-full object-contain"
+                      onerror="this.onerror=null;this.src='https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=' + encodeURIComponent('${preplyUrl}');"
+                    />
+                  </div>
+                  <span class="text-xs sm:text-sm font-bold text-oliveDark text-center">
+                    ${currentLang === "ar" ? "امسح الرمز للتسجيل في الدروس عبر بريبلي" : "Scan to book lessons on Preply"}
+                  </span>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        `;
+      }
+
+      // ٣. شرائح الشرح والأمثلة القرآنية (الشرائح ٢، ٣، ٤)
+      const examplesHtml = content.examples
+        .map(
+          (ex) => `
+          <div class="example-card rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <div class="space-y-2">
+              <div class="flex items-center justify-start">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-royalBlue text-pureWhite text-xs font-extrabold">
+                  ${ex.num}
+                </span>
+              </div>
+              <p dir="rtl" class="quran-ayah text-xl sm:text-2xl text-center py-1">
+                ${ex.verse}
+              </p>
+              <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+                ${ex.rule}
+              </p>
+            </div>
+            <div class="pt-2 border-t border-warmSand/70 text-xs font-bold text-royalBlue flex items-center justify-between">
+              <span>${t.sourcePrefix} ${ex.source}</span>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+
+      return `
+        <div class="space-y-6">
+          <div class="flex items-center justify-start border-b border-warmSand pb-3">
+            <span class="text-xs font-bold text-royalBlue bg-royalBlue/10 px-3 py-1 rounded-full">
+              ${t.headerSubtitle}
+            </span>
+          </div>
+
+          <div class="space-y-2.5">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-oliveDark leading-snug">
+              ${content.title}
+            </h2>
+            <p class="text-sm sm:text-base md:text-lg font-bold text-royalBlue leading-snug">
+              ${content.subtitle}
+            </p>
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed bg-ivoryBg/70 p-4 rounded-2xl border border-warmSand/80">
+              ${content.explanation}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${examplesHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * رسم الشريحة الحالية وتحديث شريط التقدم ونقاط المؤشر وأزرار التنقل
+     */
+    function renderCurrentSlide() {
+      try {
+        const slide = slidesData[currentSlideIndex];
+        const canvas = document.getElementById("slideCanvas");
+        if (!slide || !canvas) return;
+
+        canvas.innerHTML = renderSlideContent(slide);
+        canvas.classList.remove("slide-enter");
+        void canvas.offsetWidth;
+        canvas.classList.add("slide-enter");
+
+        // تحديث شريط التقدم
+        const progressPercent = ((currentSlideIndex + 1) / slidesData.length) * 100;
+        const progressBar = document.getElementById("progressBar");
+        if (progressBar) progressBar.style.width = `${progressPercent}%`;
+
+        // تحديث حالة أزرار السابق والتالي
+        const prevBtn = document.getElementById("prevSlideBtn");
+        const nextBtn = document.getElementById("nextSlideBtn");
+        if (prevBtn) prevBtn.disabled = currentSlideIndex === 0;
+        if (nextBtn) nextBtn.disabled = currentSlideIndex === slidesData.length - 1;
+
+        renderSlidePills();
+        renderSlideDots();
+      } catch (err) {
+        showBanner(uiTranslations[currentLang].errorMsg);
+      }
+    }
+
+    /**
+     * رسم نقاط مؤشر الشرائح
+     */
+    function renderSlideDots() {
+      const dotsContainer = document.getElementById("slideDotsContainer");
+      const t = uiTranslations[currentLang];
+      if (!dotsContainer) return;
+
+      dotsContainer.innerHTML = slidesData
+        .map((s, idx) => {
+          const active = idx === currentSlideIndex;
+          return `
+            <button
+              type="button"
+              onclick="goToSlide(${idx})"
+              aria-label="${t.slideAriaPrefix} ${s.id}"
+              class="h-2.5 rounded-full transition-all cursor-pointer ${
+                active ? "w-7 bg-royalBlue" : "w-2.5 bg-warmSand hover:bg-sandyGold"
+              }"
+            ></button>
+          `;
+        })
+        .join("");
+    }
+
+    /**
+     * رسم أزرار التنقل المباشرة بين الشرائح
+     */
+    function renderSlidePills() {
+      const container = document.getElementById("slidePillsContainer");
+      if (!container) return;
+
+      container.innerHTML = slidesData
+        .map((s, idx) => {
+          const isActive = idx === currentSlideIndex;
+          const activeClasses = isActive
+            ? "bg-royalBlue text-pureWhite border-royalBlue shadow"
+            : "bg-ivoryBg hover:bg-softCream text-oliveDark border-warmSand";
+
+          return `
+            <button
+              type="button"
+              onclick="goToSlide(${idx})"
+              class="px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${activeClasses}"
+              aria-current="${isActive ? "page" : "false"}"
+            >
+              ${s.id}. ${s[currentLang].shortTitle}
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    /**
+     * الانتقال إلى شريحة محددة أو تحريك المؤشر بمقدار خطوة (+1 أو -1)
+     */
+    function goToSlide(index) {
+      if (index < 0 || index >= slidesData.length) return;
+      currentSlideIndex = index;
+      renderCurrentSlide();
+    }
+
+    function changeSlide(delta) {
+      const targetIndex = currentSlideIndex + delta;
+      if (targetIndex >= 0 && targetIndex < slidesData.length) {
+        currentSlideIndex = targetIndex;
+        renderCurrentSlide();
+      }
+    }
+
+    /**
+     * تفعيل أو إلغاء وضع ملء الشاشة
+     */
+    async function toggleFullscreenMode() {
+      const container = document.getElementById("deckContainer");
+
+      try {
+        if (!document.fullscreenElement && !container.classList.contains("presentation-fullscreen")) {
+          if (container.requestFullscreen) {
+            await container.requestFullscreen();
+          } else {
+            container.classList.add("presentation-fullscreen", "p-4", "sm:p-8");
+          }
+        } else {
+          if (document.fullscreenElement && document.exitFullscreen) {
+            await document.exitFullscreen();
+          }
+          container.classList.remove("presentation-fullscreen", "p-4", "sm:p-8");
+        }
+      } catch (err) {
+        container.classList.toggle("presentation-fullscreen");
+        container.classList.toggle("p-4");
+        container.classList.toggle("sm:p-8");
+      } finally {
+        updateFullscreenLabel();
+      }
+    }
+
+    /**
+     * دعم التنقل بلوحة المفاتيح بما يتوافق مع اتجاه RTL و LTR
+     */
+    function handleKeyNavigation(event) {
+      const isArabic = currentLang === "ar";
+      if (event.key === "ArrowLeft") {
+        changeSlide(isArabic ? 1 : -1);
+      } else if (event.key === "ArrowRight") {
+        changeSlide(isArabic ? -1 : 1);
+      }
+    }
+
+    /**
+     * دعم السحب باللمس (Touch Swipe) على بطاقة الشريحة للموبايل والأجهزة اللوحية
+     */
+    function setupTouchSwipe() {
+      const canvas = document.getElementById("slideCanvas");
+      if (!canvas) return;
+
+      let touchStartX = 0;
+      let touchStartY = 0;
+
+      canvas.addEventListener(
+        "touchstart",
+        (e) => {
+          if (!e.touches || e.touches.length === 0) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        },
+        { passive: true }
+      );
+
+      canvas.addEventListener(
+        "touchend",
+        (e) => {
+          if (!e.changedTouches || e.changedTouches.length === 0) return;
+          const touchEndX = e.changedTouches[0].clientX;
+          const touchEndY = e.changedTouches[0].clientY;
+
+          const diffX = touchEndX - touchStartX;
+          const diffY = touchEndY - touchStartY;
+
+          if (Math.abs(diffX) > 60 && Math.abs(diffX) > Math.abs(diffY) * 1.3) {
+            const isArabic = currentLang === "ar";
+            if (diffX < 0) {
+              changeSlide(isArabic ? 1 : -1);
+            } else {
+              changeSlide(isArabic ? -1 : 1);
+            }
+          }
+        },
+        { passive: true }
+      );
+    }
+
+    /**
+     * تهيئة العرض التقديمي عند تحميل الصفحة
+     */
+    window.addEventListener("DOMContentLoaded", () => {
+      applyLanguageLayout();
+      renderCurrentSlide();
+      setupTouchSwipe();
+      document.addEventListener("keydown", handleKeyNavigation);
+      document.addEventListener("fullscreenchange", () => {
+        const container = document.getElementById("deckContainer");
+        if (!document.fullscreenElement && container) {
+          container.classList.remove("presentation-fullscreen", "p-4", "sm:p-8");
+        }
+        updateFullscreenLabel();
+      });
+    });
+  </script>
+</body>
+</html>
